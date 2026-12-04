@@ -1,0 +1,29 @@
+10
+Prog Intro to Programming
+Math Discrete Mathematics
+DSA Data Structures & Algorithms
+Calc Calculus & Linear Algebra
+DB Database Systems
+Web Web Development
+OS Operating Systems
+Net Computer Networks
+Arch Software Architecture
+Cap Capstone Project
+17
+Prog DSA
+Prog DB
+Prog Web
+Math DSA
+Math Arch
+DSA OS
+DSA Net
+DSA Arch
+Calc OS
+Calc Net
+DB Web
+DB Cap
+Web Cap
+OS Cap
+Net Cap
+Arch Cap
+Math Calc

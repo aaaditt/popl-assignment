@@ -1,0 +1,6 @@
+# Build outputs and generated files
+group999
+group999prolog
+*.o
+coefficients
+output.txt
