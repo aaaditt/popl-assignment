@@ -1,6 +1,6 @@
 # Build outputs and generated files
-group999
-group999prolog
+group138
+group138prolog
 *.o
 coefficients
 output.txt

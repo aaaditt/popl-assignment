@@ -1,9 +1,9 @@
-% POPL Assignment - Problem 3 (SWI-Prolog) - Group 999
+% POPL Assignment - Problem 3 (SWI-Prolog) - Group 138
 % f(n) = A*n^2 + B*n + C            for n = 0, 1, 2
 % f(n) = D*f(n-1) + X + Y*f(n-2)    for n > 2
 %
-% Compile: swipl -o group999prolog -c group999prolog.pro
-% Run:     ./group999prolog
+% Compile: swipl -o group138prolog -c group138prolog.pro
+% Run:     ./group138prolog
 
 % Coefficients from Problem 1 (ASCII sum = 1550)
 coeff(a, 3).

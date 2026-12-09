@@ -1,8 +1,8 @@
-# POPL Assignment - Problem 2 (PicoLisp) - Group 999
+# POPL Assignment - Problem 2 (PicoLisp) - Group 138
 # f(n) = A*n^2 + B*n + C            for n = 0, 1, 2
 # f(n) = D*f(n-1) + X + Y*f(n-2)    for n > 2
 #
-# Run: pil group999.l     (then press Ctrl-D to return to the shell)
+# Run: pil group138.l     (then press Ctrl-D to return to the shell)
 
 # Coefficients from Problem 1 (ASCII sum = 1550)
 (setq A 3  B 4  C 7  D 3  X 1  Y 3)

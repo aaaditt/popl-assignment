@@ -1,4 +1,4 @@
-# POPL Assignment 2026 - Report - Group 999
+# POPL Assignment 2026 - Report - Group 138
 
 **Members (ID numbers):** 2024A7PS0248U, 2024A7PS0286U
 **Problems solved:** 1, 2, 3, 4 (two-member group)
@@ -39,14 +39,14 @@ Let L be the total number of characters in all the IDs (here L = 26).
 - Total time **O(L)**; with fixed-length IDs this is effectively constant.
 - Space: **O(1)** extra (one running sum and six integers).
 
-### Code (`group999.cpp`)
+### Code (`group138.cpp`)
 ```cpp
-// POPL Assignment - Problem 1 (C++) - Group 999
+// POPL Assignment - Problem 1 (C++) - Group 138
 // Computes coefficients A, B, C, D, X, Y from the sum of the ASCII values
 // of every character in the ID numbers of all group members.
 //
-// Compile: g++ -o group999 group999.cpp
-// Run:     ./group999 > coefficients
+// Compile: g++ -o group138 group138.cpp
+// Run:     ./group138 > coefficients
 //          cat coefficients
 
 #include <iostream>
@@ -95,8 +95,8 @@ int main() {
 
 ### Commands
 ```sh
-g++ -o group999 group999.cpp
-./group999 > coefficients
+g++ -o group138 group138.cpp
+./group138 > coefficients
 cat coefficients
 ```
 
@@ -176,13 +176,13 @@ f(n-1) and f(n-2), with no memoisation.
 ### Time complexity
 See "Time complexity (same for PicoLisp and Prolog)" above: **O(phi^n)** time, **O(n)** space.
 
-### Code (`group999.l`)
+### Code (`group138.l`)
 ```lisp
-# POPL Assignment - Problem 2 (PicoLisp) - Group 999
+# POPL Assignment - Problem 2 (PicoLisp) - Group 138
 # f(n) = A*n^2 + B*n + C            for n = 0, 1, 2
 # f(n) = D*f(n-1) + X + Y*f(n-2)    for n > 2
 #
-# Run: pil group999.l     (then press Ctrl-D to return to the shell)
+# Run: pil group138.l     (then press Ctrl-D to return to the shell)
 
 # Coefficients from Problem 1 (ASCII sum = 1550)
 (setq A 3  B 4  C 7  D 3  X 1  Y 3)
@@ -201,7 +201,7 @@ See "Time complexity (same for PicoLisp and Prolog)" above: **O(phi^n)** time, *
 
 ### Commands
 ```sh
-pil group999.l        # then Ctrl-D to return to the shell
+pil group138.l        # then Ctrl-D to return to the shell
 ```
 
 ### Results
@@ -238,14 +238,14 @@ Execution time: <see table> microseconds
 ### Time complexity
 See "Time complexity (same for PicoLisp and Prolog)" above: **O(phi^n)** time, **O(n)** space.
 
-### Code (`group999prolog.pro`)
+### Code (`group138prolog.pro`)
 ```prolog
-% POPL Assignment - Problem 3 (SWI-Prolog) - Group 999
+% POPL Assignment - Problem 3 (SWI-Prolog) - Group 138
 % f(n) = A*n^2 + B*n + C            for n = 0, 1, 2
 % f(n) = D*f(n-1) + X + Y*f(n-2)    for n > 2
 %
-% Compile: swipl -o group999prolog -c group999prolog.pro
-% Run:     ./group999prolog
+% Compile: swipl -o group138prolog -c group138prolog.pro
+% Run:     ./group138prolog
 
 % Coefficients from Problem 1 (ASCII sum = 1550)
 coeff(a, 3).
@@ -290,8 +290,8 @@ main :-
 
 ### Commands
 ```sh
-swipl -o group999prolog -c group999prolog.pro
-./group999prolog
+swipl -o group138prolog -c group138prolog.pro
+./group138prolog
 ```
 
 ### Results
@@ -350,12 +350,12 @@ Let V = number of nodes (10) and E = number of edges (17).
 - Every edge is looked at exactly once, when its source node is removed: O(E).
 - **Total time O(V + E). Space O(V + E)** for the adjacency list, in-degree table, queue and result.
 
-### Code (`group999.py`)
+### Code (`group138.py`)
 ```python
-# POPL Assignment - Problem 4 (Python) - Group 999
+# POPL Assignment - Problem 4 (Python) - Group 138
 # Topological sort of a course-prerequisite DAG using Kahn's algorithm (BFS).
 #
-# Run: python3 group999.py < input.txt > output.txt
+# Run: python3 group138.py < input.txt > output.txt
 #
 # Input format (read from standard input):
 #   line 1          : number of nodes N
@@ -495,7 +495,7 @@ Math Calc
 
 ### Commands
 ```sh
-python3 group999.py < input.txt > output.txt
+python3 group138.py < input.txt > output.txt
 cat output.txt
 ```
 

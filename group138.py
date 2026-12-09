@@ -1,7 +1,7 @@
-# POPL Assignment - Problem 4 (Python) - Group 999
+# POPL Assignment - Problem 4 (Python) - Group 138
 # Topological sort of a course-prerequisite DAG using Kahn's algorithm (BFS).
 #
-# Run: python3 group999.py < input.txt > output.txt
+# Run: python3 group138.py < input.txt > output.txt
 #
 # Input format (read from standard input):
 #   line 1          : number of nodes N

@@ -1,9 +1,9 @@
-// POPL Assignment - Problem 1 (C++) - Group 999
+// POPL Assignment - Problem 1 (C++) - Group 138
 // Computes coefficients A, B, C, D, X, Y from the sum of the ASCII values
 // of every character in the ID numbers of all group members.
 //
-// Compile: g++ -o group999 group999.cpp
-// Run:     ./group999 > coefficients
+// Compile: g++ -o group138 group138.cpp
+// Run:     ./group138 > coefficients
 //          cat coefficients
 
 #include <iostream>
