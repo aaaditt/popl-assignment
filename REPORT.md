@@ -3,11 +3,10 @@
 **Members:** Aadit Chandra (2024A7PS0248U) - L2, Mohammed Fardeen (2024A7PS0286U) - L2
 **Problems solved:** 1, 2, 3, 4 (two-member group)
 
-> **Status of results.** All program outputs below were produced by actually running the code
-> on Debian Linux (g++ 14.2.0, SWI-Prolog 9.2.9, PicoLisp, Python 3.13.5) in Docker on a laptop.
-> The outputs (the numbers) are deterministic and will be the same on the server.
-> **Execution times depend on the machine**, so every "Server" timing is marked
-> **TO FILL - run on 172.16.22.64** and must be copied from the terminal during the run on the server.
+> **Status of results.** All outputs and server timings below come from running the code on the
+> lab server 172.16.22.64 (mmlab-gpu1, Ubuntu 22.04: g++ 13.4.0, SWI-Prolog 8.4.2, PicoLisp, Python 3.10.12)
+> on 10 Dec 2026. The screenshots are in `outputs/screenshots/` and the raw text in `outputs/`.
+> The outputs (the numbers) are deterministic; execution times vary slightly from run to run.
 
 ---
 
@@ -118,7 +117,7 @@ Execution time: <see table> microseconds
 | Run | Execution time |
 |---|---|
 | Local check (Docker, Debian) | 5 microseconds |
-| Server 172.16.22.64 | **TO FILL - run on 172.16.22.64** |
+| Server 172.16.22.64 | 2 microseconds |
 
 ---
 
@@ -219,7 +218,7 @@ Execution time: <see table> microseconds
 | Run | Execution time |
 |---|---|
 | Local check (Docker, Debian) | 10 microseconds |
-| Server 172.16.22.64 | **TO FILL - run on 172.16.22.64** |
+| Server 172.16.22.64 | 8 microseconds |
 
 ---
 
@@ -309,7 +308,7 @@ Execution time: <see table> microseconds
 | Run | Execution time |
 |---|---|
 | Local check (Docker, Debian), compiled | 318 microseconds |
-| Server 172.16.22.64 | **TO FILL - run on 172.16.22.64** |
+| Server 172.16.22.64 | 124 microseconds |
 
 ---
 
@@ -553,7 +552,7 @@ before V in our order.
 | Run | Execution time (Kahn's algorithm only) |
 |---|---|
 | Local check (Docker, Debian) | 19.10 microseconds |
-| Server 172.16.22.64 | **TO FILL - run on 172.16.22.64** |
+| Server 172.16.22.64 | 14.93 microseconds |
 
 ---
 
