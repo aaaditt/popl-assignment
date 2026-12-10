@@ -1,0 +1,7 @@
+Date:     Thu Dec 10 08:37:56 PM +04 2026
+Machine:  2024A7PS0248U@mmlab-gpu1
+System:   Linux mmlab-gpu1 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+g++:      g++ (Ubuntu 13.4.0-6ubuntu1~22~ppa2) 13.4.0
+Prolog:   SWI-Prolog version 8.4.2 for x86_64-linux
+PicoLisp: /usr/bin/pil
+Python:   Python 3.10.12

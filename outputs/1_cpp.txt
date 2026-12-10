@@ -1,0 +1,10 @@
+ID 1: 2024A7PS0248U
+ID 2: 2024A7PS0286U
+Sum of ASCII values = 1550
+A = 3
+B = 4
+C = 7
+D = 3
+X = 1
+Y = 3
+Execution time: 2 microseconds

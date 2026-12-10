@@ -1,0 +1,38 @@
+Execution time: 14.93 microseconds
+Topological Sort using Kahn's Algorithm (BFS-based)
+Number of nodes (courses): 10
+Number of edges (prerequisites): 17
+
+Courses:
+1. Intro to Programming (Prog)
+2. Discrete Mathematics (Math)
+3. Data Structures & Algorithms (DSA)
+4. Calculus & Linear Algebra (Calc)
+5. Database Systems (DB)
+6. Web Development (Web)
+7. Operating Systems (OS)
+8. Computer Networks (Net)
+9. Software Architecture (Arch)
+10. Capstone Project (Cap)
+
+Prerequisites (from --> to):
+1. Prog --> DSA
+2. Prog --> DB
+3. Prog --> Web
+4. Math --> DSA
+5. Math --> Arch
+6. DSA --> OS
+7. DSA --> Net
+8. DSA --> Arch
+9. Calc --> OS
+10. Calc --> Net
+11. DB --> Web
+12. DB --> Cap
+13. Web --> Cap
+14. OS --> Cap
+15. Net --> Cap
+16. Arch --> Cap
+17. Math --> Calc
+
+Final Linear Topological Order String:
+Prog --> Math --> DB --> DSA --> Calc --> Web --> Arch --> OS --> Net --> Cap

@@ -1,0 +1,7 @@
+f(0) = 7
+f(1) = 14
+f(2) = 27
+f(4) = 454
+f(7) = 24910
+f(9) = 358036
+Execution time: 124 microseconds
