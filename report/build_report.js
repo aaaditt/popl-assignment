@@ -16,11 +16,11 @@ const {
 
 // ---------------------------------------------------------------- settings
 const MEMBERS = [
-  { name: "AADIT CHANDRA", id: "2024A7PS0248U", section: "[Lab section]" },
-  { name: "[FARDIN - FULL NAME]", id: "2024A7PS0286U", section: "[Lab section]" },
+  { name: "AADIT CHANDRA", id: "2024A7PS0248U", section: "L2" },
+  { name: "MOHAMMED FARDEEN", id: "2024A7PS0286U", section: "L2" },
 ];
 const GROUP = 138;
-const SUBMITTED_ON = "[Date of submission]";
+const SUBMITTED_ON = "10th December 2026";
 
 const ROOT = path.join(__dirname, "..");
 const OUT_FILE = path.join(ROOT, `Group${GROUP}_POPL_Report.docx`);

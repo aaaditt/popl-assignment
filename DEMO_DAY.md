@@ -22,7 +22,7 @@ Read this before the demo. The theory for the viva is in **[VIVA_PREP.md](VIVA_P
 ### Timeline on the day
 ```
 You arrive → say the 4 names → faculty logs in and runs the 4 programs (3 min)
-           → viva: Aadit (3 min) → viva: Fardin (3 min) → done
+           → viva: Aadit (3 min) → viva: Fardeen (3 min) → done
 ```
 
 ---
@@ -164,7 +164,7 @@ For each problem the report needs: **Algorithm ✅, Time Complexity (Big-O) ✅,
 ## Final checklist
 
 - [ ] Files copied to **Aadit's** server account, and `sh setup_on_server.sh` → all 4 worked
-- [ ] Files copied to **Fardin's** server account, and `sh setup_on_server.sh` → all 4 worked
+- [ ] Files copied to **Fardeen's** server account, and `sh setup_on_server.sh` → all 4 worked
 - [ ] Server times copied into `REPORT.md`
 - [ ] Names added to `REPORT.md`, exported to PDF, **uploaded to LMS**
 - [ ] Both of us can say the 4 names without looking

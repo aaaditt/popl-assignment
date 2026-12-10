@@ -23,7 +23,7 @@ The idea: solve small problems in **four very different languages** so you see f
 | Member | ID |
 |---|---|
 | Aadit | 2024A7PS0248U |
-| Fardin | 2024A7PS0286U |
+| Fardeen | 2024A7PS0286U |
 
 ---
 
@@ -34,7 +34,7 @@ Take both our ID numbers, add up the ASCII code of every character, and use that
 six numbers:
 
 ```
-sum = 1550   (774 from Aadit's ID + 776 from Fardin's)
+sum = 1550   (774 from Aadit's ID + 776 from Fardeen's)
 A = 1550 % 4 + 1 = 3      B = 1550 % 7 + 1 = 4     C = 1550 % 8 + 1 = 7
 D = 1550 % 9 + 1 = 3      X = 1550 % 10 + 1 = 1    Y = 1550 % 6 + 1 = 3
 ```
@@ -115,7 +115,7 @@ Demo week ends Fri 11 Dec. Check LMS or ask the faculty.
 
 ### Step 3: Set up BOTH server accounts (follow [DEMO_DAY.md](DEMO_DAY.md))
 Copy the 6 files to the server, then run **`sh setup_on_server.sh`** once. It compiles the executables,
-runs all 4 programs and prints the four names card. Do this in **Aadit's and Fardin's** accounts, because
+runs all 4 programs and prints the four names card. Do this in **Aadit's and Fardeen's** accounts, because
 the faculty may log in to either.
 
 ### Step 4: Finish the report and upload it to LMS

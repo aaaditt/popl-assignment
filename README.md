@@ -2,10 +2,10 @@
 
 Two-member group, so Problems 1-4.
 
-| Member | ID number |
-|---|---|
-| Member 1 | 2024A7PS0248U |
-| Member 2 | 2024A7PS0286U |
+| Member | ID number | Section |
+|---|---|---|
+| Aadit Chandra | 2024A7PS0248U | L2 |
+| Mohammed Fardeen | 2024A7PS0286U | L2 |
 
 | Problem | Language | File |
 |---|---|---|
