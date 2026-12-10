@@ -91,16 +91,16 @@ output are all correct.
 
 ## 4. How we get marked (three parts)
 
-From the top of the PDF:
+Updated with the instructor's message of 10 Dec. **Full details are in [DEMO_DAY.md](DEMO_DAY.md).**
 
-1. **DEMO.** During demo week (7–11 Dec), log in to **your own Linux account on the server
-   `172.16.22.64`** (a college lab server, so you must be on campus or the college network), then compile
-   and run each program in front of the evaluator. **Each program must print its execution time in the
-   terminal.** Ours already do.
-2. **REPORT UPLOAD to LMS.** This is the "online submission" you were thinking of. Upload the
-   report to the course page on LMS. For **each problem** it must contain: Algorithm, Time
-   Complexity (Big-O), Code, and Execution time. Our `REPORT.md` already has this structure.
-3. **VIVA.** The evaluator asks theory questions about PicoLisp, SWI-Prolog, Python and C++. See section 6.
+1. **DEMO (3 min).** The **faculty logs in to our account** on `172.16.22.64` and runs the programs
+   themselves. We tell them four names **in person**: `group138` (C++ executable), `group138.l`
+   (PicoLisp file), `group138prolog` (Prolog executable) and `group138.py` (Python source). So the files must
+   already be **on the server and compiled** before the demo.
+2. **VIVA (3 min, individual).** Straight after the demo, each of us separately gets theory questions on
+   **PicoLisp, SWI-Prolog and Python**. See **[VIVA_PREP.md](VIVA_PREP.md)**.
+3. **REPORT.** Marked separately, from the **LMS submission folder** (algorithm, code, complexity). It
+   must be uploaded.
 
 ---
 
@@ -111,41 +111,26 @@ Our group number is **138**. All files are renamed (`group138.cpp`, `group138.l`
 `group138.py`) and every 999 is replaced.
 
 ### Step 2: Find out when our demo slot is
-Demo week is already under way (it ends Fri 11 Dec). Check LMS or ask the instructor or TA for our slot.
+Demo week ends Fri 11 Dec. Check LMS or ask the faculty.
 
-### Step 3: Practise on the server *before* the demo
-Copy the files to your account and run each program once (the full commands are in `README.md`):
-```sh
-scp group138.cpp group138.l group138prolog.pro group138.py input.txt <username>@172.16.22.64:~/
-ssh <username>@172.16.22.64
-which g++ pil picolisp swipl pl python3        # see which tools exist
+### Step 3: Set up BOTH server accounts (follow [DEMO_DAY.md](DEMO_DAY.md))
+Copy the 6 files to the server, then run **`sh setup_on_server.sh`** once. It compiles the executables,
+runs all 4 programs and prints the four names card. Do this in **Aadit's and Fardin's** accounts, because
+the faculty may log in to either.
 
-g++ -o group138 group138.cpp && ./group138 > coefficients && cat coefficients
-pil group138.l                                  # Ctrl-D to exit
-swipl -o group138prolog -c group138prolog.pro && ./group138prolog
-python3 group138.py < input.txt > output.txt && cat output.txt
-```
-⚠️ **Some commands in the PDF itself are wrong** (`gcc ... -c` does not produce a runnable program, and
-`group138` needs `./` in front of it). Use the commands above or the ones in `README.md`. If the
-evaluator asks why yours differ from the PDF, the README table explains each fix.
+### Step 4: Finish the report and upload it to LMS
+- Copy the server execution times into the "TO FILL" cells of `REPORT.md`.
+- **Add our full names** next to the IDs.
+- Export to **PDF** and upload it to the LMS submission folder (plus the program files if there's a slot).
+  **Check the deadline on LMS.**
 
-### Step 4: Finish the report
-- Fill the four **"TO FILL - run on 172.16.22.64"** cells in `REPORT.md` with the times the server printed.
-- **Add our names** next to the IDs (the form collected ID, NAME and SECTION, so the report should show them).
-- Convert it to **PDF** for LMS (open it in VS Code and use a "Markdown PDF" extension, or paste it into
-  Google Docs or Word and export). Unless LMS asks for something else, upload **the PDF report plus the 5
-  program files**.
-
-### Step 5: Upload to LMS
-Find the POPL assignment submission on LMS and upload before the deadline it shows. It is probably due
-around demo week, so **check the exact deadline on LMS today.**
-
-### Step 6: Prepare for the viva (both of you)
-Both of you should be able to explain **every** file, not just "your" part. Use the cheat sheet below.
+### Step 5: Prepare for the viva (both of us)
+Go through **[VIVA_PREP.md](VIVA_PREP.md)** and quiz each other on its rapid-fire section. Each of us must
+be able to explain **every** file.
 
 ---
 
-## 6. Viva cheat sheet
+## 6. Viva cheat sheet (short version; the full one is [VIVA_PREP.md](VIVA_PREP.md))
 
 **C++**
 - Compiled language: source → compiler (`g++`) → machine code → run. Statically typed.
@@ -191,7 +176,10 @@ Both of you should be able to explain **every** file, not just "your" part. Use 
 
 ```
 popl-assignment/
-├── START_HERE.md            ← this file
+├── START_HERE.md            ← this file: what the project is
+├── DEMO_DAY.md              ← what happens at the demo and how to prepare
+├── VIVA_PREP.md             ← viva theory: PicoLisp, Prolog, Python, and our code
+├── setup_on_server.sh       ← run once on 172.16.22.64: compiles and tests everything
 ├── popl_assignment2026.pdf  ← the official assignment brief
 ├── group138.cpp             Problem 1
 ├── group138.l               Problem 2

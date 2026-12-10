@@ -22,10 +22,13 @@ The algorithm, Big-O analysis, code and results for each problem are in [REPORT.
 
 ## Running on the Linux server (172.16.22.64)
 
+> **Quick way:** copy the files plus `setup_on_server.sh`, then run `sh setup_on_server.sh`. It compiles and
+> runs everything. Demo-day details: [DEMO_DAY.md](DEMO_DAY.md). Viva prep: [VIVA_PREP.md](VIVA_PREP.md).
+
 Copy the files to your account first (from your own machine):
 
 ```sh
-scp group138.cpp group138.l group138prolog.pro group138.py input.txt <username>@172.16.22.64:~/
+scp group138.cpp group138.l group138prolog.pro group138.py input.txt setup_on_server.sh <username>@172.16.22.64:~/
 ssh <username>@172.16.22.64
 ```
 
