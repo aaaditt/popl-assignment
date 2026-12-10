@@ -4,3 +4,4 @@ group138prolog
 *.o
 coefficients
 output.txt
+node_modules/

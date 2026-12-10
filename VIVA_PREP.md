@@ -266,6 +266,120 @@ program to run `main` at startup and then exit.
 
 ---
 
+## §5b. Topics from the official topic list (compre notice, 9 Dec)
+
+The comprehensive exam notice lists these topics for the three languages. They are probably the
+"HANDOUT" topics for the viva too. Here is everything not already covered above.
+
+### PicoLisp: box-and-arrow notation, `cond`, `while`, `read`, records
+- **Box-and-arrow notation** draws each cell as a box split in two halves. The left half (CAR) points to the
+  element, and the right half (CDR) points to the next box. The last CDR is `NIL` (drawn as `/`).
+  ```
+  (A B C)  =  [A|•]→[B|•]→[C|/]        (A . B) = [A|B]   ← a "dotted pair": the CDR is not a list
+  ((A B) C) = [•|•]→[C|/]
+               ↓
+              [A|•]→[B|/]
+  ```
+  So `(car '(A B C))` → `A` and `(cdr '(A B C))` → `(B C)`. `(cons 'Z '(A B))` → `(Z A B)` adds one new box in front.
+- **Atoms vs lists:** an atom is a number or a symbol (it can't be split); a list is built from cells. `(atom 'A)` → `T`.
+  `NIL` is both an atom and the empty list.
+- **`cond`** is a multi-way if:
+  ```lisp
+  (de sign (N)
+     (cond
+        ((> N 0) 'positive)
+        ((< N 0) 'negative)
+        (T 'zero) ) )          # T = "else"
+  ```
+- **`while`** loops:
+  ```lisp
+  (let I 1
+     (while (<= I 5)
+        (prinl I)
+        (inc 'I) ) )           # prints 1..5
+  ```
+- **`read`** reads one expression from the input: `(setq N (read))`, then type `7` and N is 7. Combined
+  with our function: `(prinl (f (read)))`.
+- **Procedure abstraction** means naming a computation with `de` and then using it by name, ignoring how it
+  works inside (our `f`).
+- **Record structure** stores related fields together, as a list or an association list:
+  `(setq S '((name . "Aadit") (id . "2024A7PS0248U")))`, then `(cdr (assoc 'name S))` gives `"Aadit"`.
+  Symbols can also hold properties: `(put 'Aadit 'id "2024A7PS0248U")` and `(get 'Aadit 'id)`.
+- **Primitive list operations:** `car cdr cons list append reverse length member last nth`, and `mapcar`
+  (applies a function to each element). Example: `(mapcar '((X) (* X X)) (1 2 3))` → `(1 4 9)`.
+- **Recurrence in Lisp:** factorial is `(de fact (N) (if (=0 N) 1 (* N (fact (dec N)))))`.
+
+### Prolog: terms, type predicates, logical operators, computing with relations, databases
+- **Structure of a program:** facts and rules, called *clauses*, grouped into predicates. You run it by
+  asking queries.
+- **Terms (Prolog's "types"):** atoms (`a`, `'Hello'`), numbers (`3`, `2.5`), variables (`X`, `_`), and compound
+  terms (`coeff(a, 3)`: the *functor* `coeff` with arity 2).
+- **Type predicates** test what kind of term something is:
+
+  | Predicate | True when | Example |
+  |---|---|---|
+  | `atom(X)` | X is an atom | `atom(abc)` ✓, `atom(3)` ✗ |
+  | `number(X)`, `integer(X)`, `float(X)` | X is a number / integer / float | `integer(3)` ✓ |
+  | `atomic(X)` | X is an atom or a number | `atomic(3)` ✓ |
+  | `var(X)` / `nonvar(X)` | X is unbound / bound | `var(_)` ✓ |
+  | `compound(X)` | X is a structure | `compound(f(1))` ✓ |
+  | `is_list(X)` | X is a proper list | `is_list([1,2])` ✓ |
+- **Boolean predicates** are just predicates that succeed (true) or fail (false). `true` always succeeds,
+  `fail` always fails.
+- **Logical operators:** `,` is AND, `;` is OR, `\+` is NOT (negation as failure), and `->` is if-then
+  (`( Cond -> Then ; Else )`).
+- **Expressions:** `+ - * / // mod ** abs max min sqrt`. They are evaluated **only** by `is` or by the
+  comparison operators (`<`, `>`, `=<`, `>=`, `=:=`, `=\=`).
+- **Functions via relations:** Prolog has no functions, so a function f(x) = y becomes a relation
+  `f(X, Y)`, which is exactly our `f(N, Result)`. Relations can often run "in several directions":
+  `append(X, Y, [1,2])` finds **every** way to split the list.
+  ```prolog
+  len([], 0).
+  len([_|T], N) :- len(T, N1), N is N1 + 1.     % ?- len([a,b,c], N).  gives N = 3
+  ```
+- **Database implementation:** facts act as a database table, and queries act like SELECT. To change it at
+  run time:
+  ```prolog
+  :- dynamic student/2.
+  student(aadit, '2024A7PS0248U').
+  ?- assertz(student(fardin, '2024A7PS0286U')).    % insert (asserta adds at the front)
+  ?- retract(student(aadit, _)).                   % delete
+  ?- student(Name, Id).                            % query and list all rows (press ;)
+  ```
+  Joins are just rules: `same_course(X, Y) :- enrolled(X, C), enrolled(Y, C), X \= Y.`
+
+### Python: control statements, strings, classes, inheritance
+- **Control statements:** `if / elif / else`, `for x in iterable`, `while cond`, `break`, `continue`, `pass`.
+  `range(0, 10, 2)` gives 0, 2, 4, 6, 8.
+- **Strings** are immutable sequences: `s[0]`, slicing `s[1:4]`, `s[::-1]` (reversed), `len(s)`, `s.split()` (used in
+  our code), `" --> ".join(order)` (used in our code), `s.strip()`, `s.upper()`, f-strings `f"{i}. {name}"` (used in our code).
+- **Lists vs tuples vs dict vs set:** see the table in §3. Typical operations: `lst.append(x)`, `lst.pop()`,
+  `t = (1, 2)` (can't be changed), `d[key] = value` and `d.get(key)`, `s.add(x)`, `a | b` (union), `a & b` (intersection).
+- **Functions:** `def`, default arguments, `return`, `lambda`. Python passes arguments as **object references**
+  ("call by sharing"): rebinding a parameter doesn't affect the caller, but mutating a list does.
+- **Classes and objects:**
+  ```python
+  class Course:
+      def __init__(self, code, name):     # constructor
+          self.code = code                # instance attribute
+          self.name = name
+      def __str__(self):
+          return f"{self.name} ({self.code})"
+
+  c = Course("DSA", "Data Structures")    # object = instance of the class
+  print(c)                                # Data Structures (DSA)
+  ```
+- **Single inheritance:** `class LabCourse(Course):` inherits Course's methods. `super().__init__(...)` calls
+  the parent's constructor. Overriding means redefining a parent method in the child.
+- **Multiple inheritance:** `class C(A, B):`. If A and B both define a method, Python uses the **MRO**
+  (Method Resolution Order: C → A → B → object, left to right). You can view it with `C.__mro__`. C++ also has
+  multiple inheritance, but Java doesn't (it uses interfaces instead).
+- **Encapsulation / information hiding:** a `_name` prefix means "internal" by convention, and `__name`
+  triggers name mangling. Python has no truly private members.
+- **Polymorphism:** the same method name behaves differently in different classes (duck typing).
+
+---
+
 ## §6. Rapid fire (quiz each other)
 
 1. Three PicoLisp data types? → *numbers, symbols, lists*

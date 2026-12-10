@@ -1,0 +1,7 @@
+{
+  "name": "group138-report",
+  "private": true,
+  "description": "Builds Group138_POPL_Report.docx from the code, outputs and screenshots",
+  "scripts": { "build": "node build_report.js" },
+  "dependencies": { "docx": "^9.5.0" }
+}
