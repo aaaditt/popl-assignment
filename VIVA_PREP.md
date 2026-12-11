@@ -380,6 +380,102 @@ The comprehensive exam notice lists these topics for the three languages. They a
 
 ---
 
+## §5c. ⭐ ACTUALLY ASKED in vivas (reported by classmates, 11 Dec)
+
+These are the questions she really asks. Know these answers word for word.
+
+**What is a class? (Python)**
+> "A class is a **blueprint** for creating objects. It groups **data (attributes)** and **functions
+> (methods)** together. An **object** is an **instance** of a class. In Python we define one with `class`,
+> and `__init__` is the constructor."
+```python
+class Student:
+    def __init__(self, name):   # constructor, runs when an object is created
+        self.name = name        # attribute
+    def greet(self):            # method
+        return "Hi " + self.name
+s = Student("Aadit")            # s is an object (instance) of Student
+```
+
+**What is multiple inheritance? (Python)**
+> "A child class inherits from **more than one** parent class, for example `class C(A, B):`. C gets the
+> methods of both A and B. If both have a method with the same name, Python uses the **MRO
+> (Method Resolution Order)**, searching **left to right**: C, then A, then B, then `object`."
+```python
+class A:  def hi(self): return "A"
+class B:  def hi(self): return "B"
+class C(A, B): pass
+C().hi()   # "A", because A is listed first
+```
+
+**How many child classes can a parent class have?**
+> "**Any number, with no limit.** Many classes can inherit from the same parent; that's **hierarchical
+> inheritance**. For example, `Dog(Animal)` and `Cat(Animal)`. The other direction is the special case:
+> having **one child with many parents** is *multiple* inheritance."
+
+Types of inheritance: single (1 parent → 1 child), multiple (many parents → 1 child),
+multilevel (A → B → C), hierarchical (1 parent → many children), hybrid (a mix).
+
+**What is a dictionary? (Python)**
+> "A dictionary is a **mutable** collection of **key–value pairs**, written `{key: value}`. Keys must be
+> **unique** and **immutable** (str, int, tuple). Lookup by key is **O(1)** on average, because it's a
+> hash table."
+```python
+d = {"name": "Aadit", "id": 248}
+d["name"]        # "Aadit"
+d["age"] = 20    # add a pair
+d.get("x", 0)    # 0 if the key is missing (no error)
+d.keys(), d.values(), d.items()
+```
+
+**What is a set? (Python)**
+> "A set is a **mutable, unordered** collection of **unique** elements, written `{1, 2, 3}`. Duplicates
+> are removed automatically. It supports math set operations: `|` union, `&` intersection, `-` difference.
+> An empty set is `set()`, **not** `{}`, because `{}` is an empty dict."
+```python
+s = {1, 2, 2, 3}   # {1, 2, 3}
+s.add(4); 2 in s   # True, O(1) membership test
+```
+
+**What is a deque? (Python)**
+> "A deque (**double-ended queue**, from `collections`) lets you add and remove from **both ends** in
+> **O(1)**: `append`, `appendleft`, `pop`, `popleft`. A list's `pop(0)` is O(n) because it shifts every
+> element. We used a deque as the queue in Kahn's algorithm."
+```python
+from collections import deque
+q = deque([1, 2]); q.append(3); q.popleft()   # returns 1
+```
+
+**What does a Prolog program consist of?**
+> "**Facts, rules and queries**, all made of **terms**.
+> A **fact** is unconditionally true: `parent(tom, bob).`
+> A **rule** is true *if* its body is true: `grandparent(X, Z) :- parent(X, Y), parent(Y, Z).`
+> A **query** asks Prolog to prove something: `?- grandparent(tom, Z).`
+> Facts and rules together are called **clauses**, and they form the **knowledge base** (database)."
+
+**What is a fact? (Prolog)**
+> "A clause with **no body** that is always true, e.g. `coeff(a, 3).` or `likes(mary, food).`
+> It ends with a full stop, and its name and constants start with a lowercase letter."
+
+**What is unification? (Prolog)**
+> "Unification is **matching two terms by binding variables so that they become identical**. Two terms unify
+> if they have the **same functor and arity**, and their arguments unify. A variable unifies with
+> anything."
+```prolog
+?- f(X, b) = f(a, Y).     % X = a, Y = b
+?- point(1, 2) = point(X, X).   % false: X can't be both 1 and 2
+?- X = 2+3.               % X = 2+3 (a term, not evaluated)
+```
+
+**What is `setq`? (Lisp)**
+> "`setq` **assigns values to symbols (variables)**. The name means **set quoted**: the variable name is
+> **not evaluated**, but the value is. It can set several at once: `(setq A 3 B 4)` makes A = 3 and B = 4.
+> We used it for our coefficients. It returns the last value assigned."
+
+The difference from `set`: `(set 'A 3)` needs the quote yourself, so `(setq A 3)` is the same as `(set 'A 3)`.
+
+---
+
 ## §6. Rapid fire (quiz each other)
 
 1. Three PicoLisp data types? → *numbers, symbols, lists*

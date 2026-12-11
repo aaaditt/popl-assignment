@@ -4,6 +4,38 @@ Read this before the demo. The theory for the viva is in **[VIVA_PREP.md](VIVA_P
 
 ---
 
+## ⚠️ LATEST (faculty email, Fri 11 Dec 2026). This replaces the older instructions below
+
+**Worth 30 marks. FINAL DEADLINE: Tuesday 15 Dec 2026.** No demo or viva after that.
+
+### Where and when: Lab 108
+| Day | Hours |
+|---|---|
+| **Fri 11 Dec (today)** | 3rd hour onwards, until **2:30 PM** |
+| Mon 14 Dec | Hours 2, 3, 4, 5, 6, 7 |
+| Tue 15 Dec (last day) | Hours 3, 4, 5, 8, 9 |
+
+If she isn't in the lab, **email her** and she will come. She wants students to go **starting today**.
+
+### What actually happens (simpler than we thought)
+1. **You only give your student ID.** You don't demo, explain or present code, and you don't say file names.
+2. She opens **your account** through the server's **admin account**, runs your programs and
+   checks the outputs. So **the files must already be compiled in YOUR account**
+   (`group138`, `group138prolog`, `group138.l`, `group138.py`, `input.txt`).
+   Each of us is evaluated on our own ID, so **both accounts need the files.**
+3. **4-minute individual viva** with **4 basic theory questions** on **Prolog, Python and Lisp**,
+   **from the lecture PPTs**. These are not about our code, so study the theory in VIVA_PREP.md
+   (§1–§3, §5b, §6).
+4. **After** the evaluation, upload the report to LMS.
+
+### Before going to Lab 108
+- [ ] Aadit's account (2024A7PS0248U): files present and compiled (already done in the 10 Dec run)
+- [ ] Fardeen's account (2024A7PS0286U): copy the files, then run `sh setup_on_server.sh`
+- [ ] Go through VIVA_PREP.md §6 rapid-fire once
+- [ ] After the viva: upload `Group138_POPL_Report.docx` (or its PDF) to LMS
+
+---
+
 ## What the instructor's message means
 
 > *"YOUR FACULTY WILL do LOGIN for you and see DEMO during DEC 7 to DEC 11. TELL your faculty the
